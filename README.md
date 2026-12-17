@@ -50,6 +50,18 @@ HI Engine records how shoppers use your storefront, and respects each shopper's 
 
 Contact us at [hiengine.ai/contact](https://www.hiengine.ai/contact).
 
+## ChatGPT and Codex
+
+The same skills and the same server are also packaged for the OpenAI plugin directory. The `openai/` folder holds that package: `plugin.json` (the listing text and the review cases) and `mcp.json` (the server and its OAuth settings). Claude does not read this folder.
+
+To build the package, run:
+
+```
+node openai/build.mjs
+```
+
+The script checks the package against the OpenAI submission rules and writes `dist/hi-engine-openai.zip`. It needs Node 18 or later and the `zip` command, and it sends nothing over the network. Upload the ZIP at [platform.openai.com/plugins](https://platform.openai.com/plugins).
+
 ## License
 
 [MIT](LICENSE)
