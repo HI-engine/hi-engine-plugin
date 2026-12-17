@@ -1,0 +1,26 @@
+{
+  "name": "hi-engine",
+  "displayName": "HI Engine",
+  "version": "1.0.0",
+  "description": "CRO for Shopify from your own AI. Connects Claude to the HI Engine app on your Shopify store: find where the store loses sales, run A/B tests and shopper surveys with your approval, and get a weekly store report.",
+  "author": {
+    "name": "HI Engine",
+    "url": "https://www.hiengine.ai"
+  },
+  "homepage": "https://www.hiengine.ai/hi-engine",
+  "repository": "https://github.com/HI-engine/hi-engine-plugin",
+  "license": "MIT",
+  "keywords": [
+    "shopify",
+    "ecommerce",
+    "conversion-rate-optimization",
+    "ab-testing",
+    "analytics",
+    "surveys"
+  ],
+  "icon": "./assets/hi-engine-icon.png",
+  "documentationUrl": "https://github.com/HI-engine/hi-engine-plugin#readme",
+  "supportUrl": "https://www.hiengine.ai/contact",
+  "privacyPolicyUrl": "https://www.hiengine.ai/legal/privacy-policy",
+  "termsOfServiceUrl": "https://www.hiengine.ai/legal/terms-of-use"
+}

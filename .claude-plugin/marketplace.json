@@ -1,0 +1,15 @@
+{
+  "name": "hi-engine",
+  "description": "The HI Engine plugin: CRO for Shopify from your own AI.",
+  "owner": {
+    "name": "HI Engine",
+    "url": "https://www.hiengine.ai"
+  },
+  "plugins": [
+    {
+      "name": "hi-engine",
+      "source": "./",
+      "description": "CRO for Shopify from your own AI: find where the store loses sales, run A/B tests and shopper surveys with your approval, and get a weekly store report."
+    }
+  ]
+}
