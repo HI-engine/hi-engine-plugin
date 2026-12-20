@@ -40,7 +40,10 @@ HI Engine is CRO for Shopify from your own AI. This plugin connects Claude to th
 - **It connects to one server:** `https://mcp.hiengine.ai/mcp`, over HTTPS. You sign in with OAuth and a connection code from your own store. Claude gets a token for that store only.
 - **What Claude sends:** the tool calls that your questions need, such as a date range or a page path. HI Engine receives only these calls. It does not receive your other chats or files.
 - **What Claude gets back:** analytics of your store, and the state of your tests and surveys.
-- **What can change your store:** tests, personalizations, audiences, surveys, dashboards, saved metrics, tracking rules and spend limits. Each of these tools is marked as a write tool, so Claude asks before it runs one. Each one works only after you allow it in the HI Engine app (Settings, AI tool permissions). A test or survey goes live only after you approve its launch.
+- **What can change your store:** tests, personalizations, audiences, surveys, dashboards, saved metrics, tracking rules and the usage spend limit. Each of these tools is marked as a write tool, so Claude can ask before it runs one. In the HI Engine app, Settings > AI tool permissions sets which areas AI tools can change:
+  - Dashboards, saved metrics and the spend limit are on by default.
+  - Tests, personalizations, audiences, surveys and tracking rules are off until you turn them on.
+  - A test or a survey goes live only after you approve its launch.
 
 ## Privacy and data
 
